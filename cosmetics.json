@@ -113,6 +113,15 @@
             "owners": [
                 "76561199436063606"
             ]
+        },
+        {
+            "id": "bangladesh",
+            "type": "color",
+            "name": "Bangladesh",
+            "picture": "colors/bangladesh.png",
+            "owners": [
+                "76561199181850227"
+            ]
         }
     ]
 }
