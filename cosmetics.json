@@ -151,6 +151,24 @@
             "owners": [
                 "*"
             ]
+        },
+        {
+            "id": "sunset",
+            "type": "color",
+            "name": "Sunset",
+            "picture": "colors/sunset.png",
+            "owners": [
+                "*"
+            ]
+        },
+        {
+            "id": "zebra",
+            "type": "color",
+            "name": "Zebra",
+            "picture": "colors/zebra.png",
+            "owners": [
+                "*"
+            ]
         }
     ]
 }
