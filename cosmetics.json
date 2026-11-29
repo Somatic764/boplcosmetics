@@ -123,6 +123,24 @@
             "owners": [
                 "76561199181850227"
             ]
+        },
+        {
+            "id": "romania",
+            "type": "color",
+            "name": "Romania",
+            "picture": "colors/romania.png",
+            "owners": [
+                "76561199076058084"
+            ]
+        },
+        {
+            "id": "portugal",
+            "type": "color",
+            "name": "Portugal",
+            "picture": "colors/portugal.png",
+            "owners": [
+                "76561198811372707"
+            ]
         }
     ]
 }
