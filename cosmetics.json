@@ -144,6 +144,15 @@
             ]
         },
         {
+            "id": "canada",
+            "type": "color",
+            "name": "Canada",
+            "picture": "colors/canada.png",
+            "owners": [
+                "76561199696273982"
+            ]
+        },
+        {
             "id": "ocean",
             "type": "color",
             "name": "Ocean",
