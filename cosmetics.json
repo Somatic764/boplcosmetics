@@ -169,6 +169,24 @@
             "owners": [
                 "*"
             ]
+        },
+        {
+            "id": "mint",
+            "type": "color",
+            "name": "Mint Choc Chip",
+            "picture": "colors/mint.png",
+            "owners": [
+                "*"
+            ]
+        },
+        {
+            "id": "marble",
+            "type": "color",
+            "name": "Marble",
+            "picture": "colors/marble.png",
+            "owners": [
+                "*"
+            ]
         }
     ]
 }
