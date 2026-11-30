@@ -215,6 +215,26 @@
             "owners": [
                 "*"
             ]
+        },
+        {
+            "id": "snowglobe",
+            "type": "color",
+            "name": "Snow Globe",
+            "picture": "colors/snowglobe-1.png",
+            "frames": [
+                "colors/snowglobe-2.png",
+                "colors/snowglobe-3.png",
+                "colors/snowglobe-4.png",
+                "colors/snowglobe-5.png",
+                "colors/snowglobe-6.png",
+                "colors/snowglobe-7.png",
+                "colors/snowglobe-8.png"
+            ],
+            "fps": 3,
+            "arrow": "#ffffff",
+            "owners": [
+                "*"
+            ]
         }
     ]
 }
