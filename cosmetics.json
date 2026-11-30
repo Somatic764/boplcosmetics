@@ -203,6 +203,16 @@
             "owners": [
                 "*"
             ]
+        },
+        {
+            "id": "salted-classic",
+            "type": "color",
+            "name": "Salted Classic Cookie",
+            "picture": "colors/salted-classic.png",
+            "arrow": "#fafaf6",
+            "owners": [
+                "*"
+            ]
         }
     ]
 }
