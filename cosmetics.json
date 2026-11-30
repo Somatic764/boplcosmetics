@@ -157,27 +157,21 @@
             "type": "color",
             "name": "Ocean",
             "picture": "colors/ocean.png",
-            "owners": [
-                "*"
-            ]
+            "owners": []
         },
         {
             "id": "sunset",
             "type": "color",
             "name": "Sunset",
             "picture": "colors/sunset.png",
-            "owners": [
-                "*"
-            ]
+            "owners": []
         },
         {
             "id": "zebra",
             "type": "color",
             "name": "Zebra",
             "picture": "colors/zebra.png",
-            "owners": [
-                "*"
-            ]
+            "owners": []
         },
         {
             "id": "mint",
@@ -193,9 +187,7 @@
             "type": "color",
             "name": "Marble",
             "picture": "colors/marble.png",
-            "owners": [
-                "*"
-            ]
+            "owners": []
         }
     ]
 }
