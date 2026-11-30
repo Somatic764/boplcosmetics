@@ -148,6 +148,7 @@ older versions skip them. A map style has no picture, only a recipe:
     "grass": ["#c04080", "#ffd0ea"],
     "stone": [1.1, 0.8, 1.0],
     "lights": ["#ffffff", "#ff4fa3", "#7fe0ff"],
+    "snow": "light",
     "owners": ["*"]
 }
 ```
@@ -160,6 +161,7 @@ older versions skip them. A map style has no picture, only a recipe:
 | `grass` | The grass's darkest and lightest shade, `"#rrggbb"`; it keeps its own shading in between. The little grass leaves on the platforms take a colour near the light one. |
 | `stone` | Optional: `[red, green, blue]` tints (0 to 3) for the stones, which are greyed first. `[0.83, 0.99, 1.27]` is Snowy's icy blue-grey. Left out: the game's own stones. |
 | `lights` | Optional: 1 to 12 bulb colours, `"#rrggbb"`, used in turn along a string of lights on each platform. Left out: no lights. |
+| `snow` | Optional: snow falling during matches (behind the action): `"light"`, `"medium"`, `"heavy"`, or a number of flakes up to 600. Left out: no snow. Needs Bopl Cosmetics 1.10.0. |
 | `owners` | Who can pick it: Steam IDs, `"*"` for everyone, or `[]` for nobody. |
 
 ## Notes
