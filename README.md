@@ -90,7 +90,9 @@ player in their normal colour.
 
 1. Put the picture in `colors/`, for example `colors/sweden.png`. It's stretched over the slime's
    body in every frame (left edge of the picture on the left of the body, top on top), so draw it
-   the shape of a flag, for example 220 x 160 pixels. At most 1024 pixels each way and 1 MB.
+   the shape of a flag, and big: 1024 pixels on the longer side (1024 x 683 for a 3:2 flag) keeps it
+   sharp in the scoreboard's "WINNER!!" close-up, and the mod shrinks it smoothly for small slimes.
+   At most 1024 pixels each way and 1 MB.
    See-through parts show as white.
 2. Add an item to `items` in `cosmetics.json`:
 
