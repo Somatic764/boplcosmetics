@@ -278,6 +278,26 @@
             ]
         },
         {
+            "id": "sweater",
+            "type": "color",
+            "name": "Sweater March",
+            "picture": "colors/sweater-1.png",
+            "frames": [
+                "colors/sweater-2.png",
+                "colors/sweater-3.png",
+                "colors/sweater-4.png",
+                "colors/sweater-5.png",
+                "colors/sweater-6.png",
+                "colors/sweater-7.png",
+                "colors/sweater-8.png"
+            ],
+            "fps": 4,
+            "arrow": "#f4eee2",
+            "owners": [
+                "*"
+            ]
+        },
+        {
             "id": "inferno",
             "type": "color",
             "name": "Inferno",
