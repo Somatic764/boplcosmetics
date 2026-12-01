@@ -6,9 +6,9 @@
             "type": "hat",
             "name": "Christmas Hat",
             "picture": "hats/christmas.png",
-            "width": 0.82,
-            "sink": 0.5,
-            "shift": -0.26,
+            "width": 0.849,
+            "sink": 0.674,
+            "shift": -0.39,
             "runTilt": 20,
             "runSink": 0.2,
             "owners": [
@@ -26,6 +26,20 @@
             "owners": []
         },
         {
+            "id": "lights",
+            "type": "hat",
+            "name": "Christmas Lights",
+            "picture": "hats/lights.png",
+            "width": 0.68,
+            "sink": 0.816,
+            "shift": -0.32,
+            "runTilt": 20,
+            "runSink": 0.2,
+            "owners": [
+                "*"
+            ]
+        },
+        {
             "id": "round",
             "type": "glasses",
             "name": "Round Glasses",
@@ -37,6 +51,23 @@
             "frontEye": [
                 0.8391,
                 0.3692
+            ],
+            "owners": [
+                "*"
+            ]
+        },
+        {
+            "id": "scarf",
+            "type": "glasses",
+            "name": "Winter Scarf",
+            "picture": "glasses/scarf.png",
+            "backEye": [
+                0.4991,
+                0.2771
+            ],
+            "frontEye": [
+                0.813,
+                0.0383
             ],
             "owners": [
                 "*"
