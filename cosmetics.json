@@ -235,6 +235,26 @@
             "owners": [
                 "*"
             ]
+        },
+        {
+            "id": "inferno",
+            "type": "color",
+            "name": "Inferno",
+            "picture": "colors/inferno-1.png",
+            "frames": [
+                "colors/inferno-2.png",
+                "colors/inferno-3.png",
+                "colors/inferno-4.png",
+                "colors/inferno-5.png",
+                "colors/inferno-6.png",
+                "colors/inferno-7.png",
+                "colors/inferno-8.png"
+            ],
+            "fps": 8,
+            "arrow": "#ff9a1f",
+            "owners": [
+                "76561199438881251"
+            ]
         }
     ]
 }
