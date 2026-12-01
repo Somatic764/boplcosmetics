@@ -168,6 +168,16 @@
             ]
         },
         {
+            "id": "trans",
+            "type": "color",
+            "name": "Trans Flag",
+            "picture": "colors/trans.png",
+            "arrow": "#f5a9b8",
+            "owners": [
+                "76561199220237525"
+            ]
+        },
+        {
             "id": "portugal",
             "type": "color",
             "name": "Portugal",
