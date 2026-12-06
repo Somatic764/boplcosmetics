@@ -178,6 +178,16 @@
             ]
         },
         {
+            "id": "uk",
+            "type": "color",
+            "name": "United Kingdom",
+            "picture": "colors/uk.png",
+            "arrow": "#c8102e",
+            "owners": [
+                "76561199444271817"
+            ]
+        },
+        {
             "id": "portugal",
             "type": "color",
             "name": "Portugal",
