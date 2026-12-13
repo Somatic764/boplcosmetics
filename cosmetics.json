@@ -188,6 +188,16 @@
             ]
         },
         {
+            "id": "texas",
+            "type": "color",
+            "name": "Texas",
+            "picture": "colors/texas.png",
+            "arrow": "#bf0a30",
+            "owners": [
+                "76561199061183460"
+            ]
+        },
+        {
             "id": "portugal",
             "type": "color",
             "name": "Portugal",
