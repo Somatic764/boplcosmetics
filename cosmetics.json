@@ -336,6 +336,16 @@
             "owners": [
                 "76561199438881251"
             ]
+        },
+        {
+            "id": "thunderstorm",
+            "type": "color",
+            "name": "Thunderstorm",
+            "picture": "colors/thunderstorm.png",
+            "arrow": "#a8d8ff",
+            "owners": [
+                "76561199438881251"
+            ]
         }
     ]
 }
