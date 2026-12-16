@@ -348,6 +348,26 @@
             ]
         },
         {
+            "id": "lava-lamp",
+            "type": "color",
+            "name": "Lava Lamp",
+            "picture": "colors/lava-lamp.png",
+            "arrow": "#ffa040",
+            "owners": [
+                "76561199438881251"
+            ]
+        },
+        {
+            "id": "blizzard",
+            "type": "color",
+            "name": "Blizzard",
+            "picture": "colors/blizzard.png",
+            "arrow": "#e8f0ff",
+            "owners": [
+                "76561199438881251"
+            ]
+        },
+        {
             "id": "grin",
             "type": "color",
             "name": "Grin",
