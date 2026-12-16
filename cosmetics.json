@@ -346,6 +346,16 @@
             "owners": [
                 "76561199438881251"
             ]
+        },
+        {
+            "id": "grin",
+            "type": "color",
+            "name": "Grin",
+            "picture": "colors/grin.png",
+            "arrow": "#909090",
+            "owners": [
+                "76561199817375443"
+            ]
         }
     ]
 }
