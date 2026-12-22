@@ -278,6 +278,26 @@
             ]
         },
         {
+            "id": "dragon-scales",
+            "type": "color",
+            "name": "Dragon Scales",
+            "picture": "colors/dragon-scales.png",
+            "arrow": "#46d695",
+            "owners": [
+                "*"
+            ]
+        },
+        {
+            "id": "paint-drip",
+            "type": "color",
+            "name": "Paint Drip",
+            "picture": "colors/paint-drip.png",
+            "arrow": "#ff3c78",
+            "owners": [
+                "*"
+            ]
+        },
+        {
             "id": "snowglobe",
             "type": "color",
             "name": "Snow Globe",
@@ -376,6 +396,36 @@
             "name": "Kaleidoscope",
             "picture": "colors/kaleidoscope.png",
             "arrow": "#ff6ad5",
+            "owners": [
+                "76561199438881251"
+            ]
+        },
+        {
+            "id": "jellyfish",
+            "type": "color",
+            "name": "Jellyfish",
+            "picture": "colors/jellyfish.png",
+            "arrow": "#ff78d2",
+            "owners": [
+                "76561199438881251"
+            ]
+        },
+        {
+            "id": "soda",
+            "type": "color",
+            "name": "Soda",
+            "picture": "colors/soda.png",
+            "arrow": "#ff9a3c",
+            "owners": [
+                "76561199438881251"
+            ]
+        },
+        {
+            "id": "liquid-chrome",
+            "type": "color",
+            "name": "Liquid Chrome",
+            "picture": "colors/liquid-chrome.png",
+            "arrow": "#dfe6f2",
             "owners": [
                 "76561199438881251"
             ]
