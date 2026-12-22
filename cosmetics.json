@@ -371,6 +371,16 @@
             ]
         },
         {
+            "id": "kaleidoscope",
+            "type": "color",
+            "name": "Kaleidoscope",
+            "picture": "colors/kaleidoscope.png",
+            "arrow": "#ff6ad5",
+            "owners": [
+                "76561199438881251"
+            ]
+        },
+        {
             "id": "grin",
             "type": "color",
             "name": "Grin",
