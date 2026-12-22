@@ -198,6 +198,16 @@
             ]
         },
         {
+            "id": "south-korea",
+            "type": "color",
+            "name": "South Korea",
+            "picture": "colors/south-korea.png",
+            "arrow": "#cd2e3a",
+            "owners": [
+                "76561199552629115"
+            ]
+        },
+        {
             "id": "portugal",
             "type": "color",
             "name": "Portugal",
