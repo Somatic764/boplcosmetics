@@ -116,6 +116,7 @@ player in their normal colour.
 | `arrow` | Optional: the colour of the arrows shot from the bow, written `"#rrggbb"`, for example `"#0039a6"` (blue) or `"#ffffff"` (white). Without it they're the flag's main colour: the colour covering most of the picture, white left out. The bow itself always shows the whole flag. Needs Bopl Cosmetics 1.6.5 or newer; older versions ignore it. |
 | `frames` | Optional, for an animated colour: more pictures, shown after `picture` in turn and then round again, for example `["colors/twinkle-2.png", "colors/twinkle-3.png"]` (up to 7). Draw them all the same size as `picture`. The slime and the bow animate; the trail and arrows stay one colour. Needs Bopl Cosmetics 1.14.0 or newer; older versions show only `picture`. |
 | `fps` | Optional, with `frames`: how many pictures a second, from 0.25 to 30 (2 if left out). |
+| `features` | Optional: `"panda"` draws a panda to fit the slime in every pose (patches behind the eyes, ears, paws, a nose and smile); `picture` then only gives the trail's colour. Needs Bopl Cosmetics 1.30.0 or newer; older versions show `picture`. |
 
 In the lobby, a colour is one more stop on the colour arrows after Rainbow (and Norway), for the
 players who own it.

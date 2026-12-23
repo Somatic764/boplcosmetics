@@ -320,6 +320,17 @@
             ]
         },
         {
+            "id": "panda",
+            "type": "color",
+            "name": "Panda",
+            "picture": "colors/panda.png",
+            "features": "panda",
+            "arrow": "#f4f4f4",
+            "owners": [
+                "76561199880702684"
+            ]
+        },
+        {
             "id": "snowglobe",
             "type": "color",
             "name": "Snow Globe",
