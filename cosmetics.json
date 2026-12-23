@@ -40,6 +40,18 @@
             ]
         },
         {
+            "id": "laurel",
+            "type": "hat",
+            "name": "Laurel Wreath",
+            "picture": "hats/laurel.png",
+            "width": 0.964,
+            "sink": 0.654,
+            "shift": -0.113,
+            "owners": [
+                "*"
+            ]
+        },
+        {
             "id": "round",
             "type": "glasses",
             "name": "Round Glasses",
