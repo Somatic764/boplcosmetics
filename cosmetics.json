@@ -324,7 +324,7 @@
             "type": "color",
             "name": "Panda",
             "picture": "colors/panda.png",
-            "features": "panda",
+            "features": "panda-eyes",
             "arrow": "#f4f4f4",
             "owners": [
                 "76561199880702684"
